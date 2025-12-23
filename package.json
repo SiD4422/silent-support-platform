@@ -1,0 +1,61 @@
+{
+  "name": "silent-support-system",
+  "version": "1.0.0",
+  "description": "Anonymous peer support platform where people can ask for help without fear of judgment",
+  "private": false,
+  "author": "Your Name <your.email@example.com>",
+  "homepage": ".",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/silent-support"
+  },
+  "keywords": [
+    "peer-support",
+    "anonymous",
+    "community",
+    "mental-health",
+    "help-seeking",
+    "ethical-tech",
+    "react"
+  ],
+  "dependencies": {
+    "firebase": "^10.14.1",
+    "lucide-react": "^0.263.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1",
+    "web-vitals": "^2.1.4"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "gh-pages": "^6.1.0",
+    "tailwindcss": "^3.3.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
